@@ -21,7 +21,7 @@ const secondFramePhotos = [
 ];
 
 // Audio file
-const audioSrc = `${BASE_URL}assets/mysong.mp3`;
+const audioSrc = `${BASE_URL}assets/audio.mp3`;
 
 function formatTime(seconds) {
   const safeSeconds = Math.max(0, Math.floor(seconds));
@@ -137,7 +137,7 @@ export default function App() {
       setAudioError(true);
       setPlaying(false);
       setLoading(false);
-      setStatus("Check mysong.mp3 inside public/assets.");
+      setStatus("Check audio.mp3 inside public/assets.");
     };
 
     const onPlay = () => setPlaying(true);
@@ -245,7 +245,7 @@ export default function App() {
     } catch (error) {
       if (request === playRequestRef.current) {
         setPlaying(false);
-        setStatus("Check mysong.mp3 inside public/assets.");
+        setStatus("Check audio.mp3 inside public/assets.");
       }
     } finally {
       if (request === playRequestRef.current) {
